@@ -1,5 +1,3 @@
-# Workloads & Scheduling
-
 ## Understand deployments and how to perform rolling update and rollbacks.
 
 ### [Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/)
